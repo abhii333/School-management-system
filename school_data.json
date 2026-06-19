@@ -16,13 +16,6 @@
             "age": 34,
             "email": "asha@gmai.com",
             "subject": "English",
-            "employee_id": ""
-        },
-        {
-            "name": "ASHA",
-            "age": 34,
-            "email": "asha@gmai.com",
-            "subject": "English",
             "employee_id": "1"
         }
     ]
